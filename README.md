@@ -194,7 +194,7 @@ Special thanks to everybody that supported it so far! You are all amazing.
 For people interested in understanding how PicoMemcard works I provide a more extensive explanation in [this post] (although now somewhat outdated).
 
 ## Thanks To
-* [Schermaiolo] - Writing the Game ID write function
+* [Schermaiolo] - Writing the Game ID write function ([d8c6fab](https://github.com/MrPalloncini/PicoMemcard/commit/d8c6fab59f83b7d29f7b5e39c472f19070bf768a))
 * [SantX27] - Debugging the 1.0.3 firmware to work on the Bitfunx Memory card
 * [whitezombie2000] - Extensive debugging and report of all bugs related to Picomemcard, without him the releases would be way more buggy.
 * [wired-filipino-owl] - Documentation and implementation of the led functionality on the Bitfunx Memory card.
